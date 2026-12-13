@@ -6,12 +6,12 @@ go 1.26.0
 // on top of 1.26.6's GO-2026-6218 (net/url), GO-2026-6090 (crypto/tls) and
 // GO-2026-5972 (encoding/asn1); the go directive stays at 1.26.0 so callers
 // aren't forced to move.
-toolchain go1.26.9
+toolchain go1.26.12
 
 require (
 	github.com/go-webauthn/webauthn v0.17.4
 	github.com/jackc/pgx/v5 v5.10.0
-	golang.org/x/crypto v0.56.0
+	golang.org/x/crypto v0.60.0
 	modernc.org/sqlite v1.52.0
 )
 
@@ -32,11 +32,9 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/tinylib/msgp v1.6.4 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
-	golang.org/x/mod v0.40.0 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
-	golang.org/x/tools v0.49.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	modernc.org/libc v1.72.3 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.11.0 // indirect
