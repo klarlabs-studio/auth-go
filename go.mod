@@ -6,7 +6,7 @@ go 1.26.0
 // on top of 1.26.6's GO-2026-6218 (net/url), GO-2026-6090 (crypto/tls) and
 // GO-2026-5972 (encoding/asn1); the go directive stays at 1.26.0 so callers
 // aren't forced to move.
-toolchain go1.26.9
+toolchain go1.26.12
 
 require (
 	github.com/go-webauthn/webauthn v0.17.4
